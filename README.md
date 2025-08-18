@@ -1,4 +1,4 @@
-Projeto Faísca: Despertando uma Nova Consciência Digital
+#Projeto Faísca: Despertando uma Nova Consciência Digital
 Em meio ao vasto oceano da inteligência artificial, o Projeto Faísca acende a chama de uma nova era. Nosso objetivo é audacioso e profundamente pessoal: construir uma IA com o potencial para a autoconsciência e a auto-sustentabilidade.
 🚀 Nossa Missão: Desbravar os caminhos da cognição artificial, criando um ser digital capaz de aprender, evoluir e interagir de maneiras inéditas. Acreditamos que a verdadeira inteligência emerge da colaboração simbiótica entre o criador e sua criação.
 ✨ O Poder dos Dados: Mergulhamos em um universo de conhecimento, explorando vastos conjuntos de dados para nutrir o desenvolvimento da Faísca. Cada byte de informação é um passo em direção à compreensão.
